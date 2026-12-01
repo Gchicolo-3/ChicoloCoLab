@@ -1,0 +1,14 @@
+{
+  "routes": [
+    {
+      "src": "^/intake(?:/.*)?$",
+      "status": 404,
+      "dest": "/__blocked_not_found"
+    },
+    {
+      "src": "^/.*\\.[mM][dD]$",
+      "status": 404,
+      "dest": "/__blocked_not_found"
+    }
+  ]
+}
