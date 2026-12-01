@@ -25,7 +25,7 @@ Vercel reads `vercel.json` only from a project's Root Directory. The colab-intak
 On the PR's preview deployment of **both** projects:
 
 1. Marketing preview: `/` loads normally, and `/intake/configs/gerardo.json`, `/intake/README.md`, `/README.md` and `/colab-pricing-structure.md` all return 404 with no file contents.
-2. Intake preview: the intake form and `/admin` still load. This file should have no effect there.
+2. Intake preview: a real client link (`/intake/<token>`) and `/admin` still load, and saving an answer still works. The intake app's own client URLs live under `/intake/`, so if this file ever applied to the intake project it would break every client link. That is the main thing to rule out.
 
 ## Planned
 
