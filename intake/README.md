@@ -48,4 +48,8 @@ With `INTAKE_STORE=memory` in a non production run, a throwaway in memory store 
 
 ## Deploy
 
-Separate Vercel project `colab-intake`, Root Directory set to `intake`. The repo root has a `.vercelignore` so the static CoLab site project does not pick up this folder.
+Separate Vercel project `colab-intake`, Root Directory set to `intake`.
+
+There is no root `.vercelignore` (it was tried and removed in 69f2297 because it also excluded this folder from the colab-intake build). Instead, the repo root `vercel.json` makes the static CoLab site project return 404 for `/intake/*` and `*.md`. Vercel reads `vercel.json` only from a project's Root Directory, so that file does not apply to this app. See the root `README.md` for the preview checks to run before merging.
+
+Client configs (`configs/*.json`) are still in the repo because `lib/configs.ts` imports them. Moving them into the database is planned for Session 2.
