@@ -11,8 +11,12 @@ This repo holds two separate things that deploy as two separate Vercel projects:
 
 The marketing project is a plain static deploy, so by default it serves every file in the repo, `intake/` included. The root `vercel.json` stops that. Its `routes` run before the filesystem and return 404 for:
 
-- anything under `/intake` (client configs, intake source, `.env.example`, and so on)
+- anything under `/intake`, matched case-insensitively (client configs, intake source, `.env.example`, and so on)
 - any path ending in `.md` (internal docs, READMEs)
+- `/vercel.json` itself
+- any dotfile or dot folder (`/.env`, `/.gitignore`, and so on). This also blocks `/.well-known/`; if the marketing site ever needs a file there, add an allow rule above this one.
+
+The only file the marketing project is meant to serve is `index.html`. New internal docs or configs should never go at the repo root; if one has to, add a block rule here in the same commit.
 
 Each block rule also rewrites to a path that does not exist (`/__blocked_not_found`), so the original file body is never sent, even with a 404 status.
 
