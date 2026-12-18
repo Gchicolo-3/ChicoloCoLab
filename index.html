@@ -3,8 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chicolo Consultative CoLab — AI · Websites · CRM · Agency</title>
-<meta name="description" content="Built by a working real estate agent who figured out AI. We build custom CRMs, websites, and AI systems for agents and small businesses.">
+<title>$250 AI Workflow Audit for Local Small Businesses | Chicolocolab</title>
+<meta name="description" content="A $250 AI Workflow Audit for local small businesses. 60 minutes with George, then a 1-page AI Action Plan within 24 hours showing your biggest time drains and practical fixes. The $250 comes off any build.">
+<meta property="og:title" content="$250 AI Workflow Audit | Chicolocolab">
+<meta property="og:description" content="One hour with George. One clear plan the next day. Practical AI fixes for local small businesses, in plain English.">
+<meta property="og:type" content="website">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -360,7 +363,7 @@ h3 {
 .stat-label { font-size: 0.84rem; color: var(--muted); }
 
 /* ── PRICING ── */
-.pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 48px; }
+.pricing-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 48px; max-width: 880px; }
 .price-card {
   background: var(--card);
   border: 1px solid var(--border2);
@@ -588,7 +591,8 @@ footer {
 }
 .footer-logo span { color: var(--gold2); }
 .footer-note { font-size: 0.76rem; color: var(--muted); }
-.footer-links { display: flex; gap: 20px; }
+.footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
+.footer-copy { font-size: 0.76rem; color: var(--muted); text-align: right; line-height: 1.7; }
 .footer-links a { font-size: 0.78rem; color: var(--muted); text-decoration: none; transition: color 0.2s; }
 .footer-links a:hover { color: var(--ice); }
 
@@ -604,6 +608,7 @@ footer {
   .problem-grid { grid-template-columns: 1fr 1fr; }
   .two-col, .three-col { grid-template-columns: 1fr; }
   footer { flex-direction: column; gap: 12px; padding: 28px 20px; }
+  .footer-copy { text-align: left; }
 }
 </style>
 </head>
@@ -611,36 +616,36 @@ footer {
 
 <!-- NAV -->
 <nav>
-  <a href="#" class="nav-logo">Chicolo <span>CoLab</span></a>
+  <a href="#top" class="nav-logo">Chicolo<span>colab</span></a>
   <div class="nav-links">
-    <a href="#services">Services</a>
+    <a href="#audit">The Audit</a>
     <a href="#how">How It Works</a>
     <a href="#pricing">Pricing</a>
-    <a href="#book">Book a Call</a>
+    <a href="#book">Free Intro Call</a>
   </div>
-  <a href="https://calendly.com/gchicolo3/30min" target="_blank" class="nav-cta">Book a Free Call →</a>
+  <a href="#crm-intake" class="nav-cta">Request Your $250 Audit →</a>
 </nav>
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero" id="top">
   <div class="hero-bg"></div>
   <div class="hero-grid"></div>
   <div class="hero-content">
-    <div class="hero-eyebrow"><span></span> Chicolo Consultative CoLab</div>
-    <h1>AI. Websites. CRMs.<br><em>Built by someone<br>who gets it.</em></h1>
+    <div class="hero-eyebrow"><span></span> $250 AI Workflow Audit</div>
+    <h1>One hour with George.<br><em>One clear plan<br>the next day.</em></h1>
     <p class="hero-sub">
-      I'm a working real estate agent in Bergen County who figured out how to use AI to run a smarter business. <strong>Now I build custom tools, websites, and AI systems for agents and small businesses</strong> — fast, practical, and actually useful.
+      You've heard AI can save you time, but nobody has shown you where it fits in your day. For $250, we spend 60 minutes walking through how your business really runs: leads, follow ups, quotes, invoicing, your inbox, scheduling, and marketing. <strong>Within 24 hours you get a 1-page AI Action Plan</strong> with your 3 to 5 biggest time drains and practical fixes you can start using right away.
     </p>
     <div class="hero-actions">
-      <a href="#crm-intake" class="btn-primary">Start a Project →</a>
-      <a href="https://calendly.com/gchicolo3/30min" target="_blank" class="btn-ghost">Book a Free Call →</a>
+      <a href="#crm-intake" class="btn-primary">Request Your $250 Audit →</a>
+      <a href="#audit" class="btn-ghost">See What's Included</a>
     </div>
     <div class="hero-proof">
-      <div class="proof-item"><span class="proof-dot"></span> Active NJ real estate agent</div>
+      <div class="proof-item"><span class="proof-dot"></span> 60 minutes, one on one</div>
       <div class="proof-divider"></div>
-      <div class="proof-item"><span class="proof-dot"></span> Custom CRMs built & deployed</div>
+      <div class="proof-item"><span class="proof-dot"></span> Written plan within 24 hours</div>
       <div class="proof-divider"></div>
-      <div class="proof-item"><span class="proof-dot"></span> Bergen County & nationwide</div>
+      <div class="proof-item"><span class="proof-dot"></span> $250 credited toward any build</div>
     </div>
   </div>
 </section>
@@ -650,86 +655,89 @@ footer {
   <div class="section-inner">
     <div class="problem-grid">
       <div class="problem-item">
-        <div class="problem-icon">📋</div>
-        <div class="problem-text">Running your business on spreadsheets</div>
-        <div class="problem-sub">And losing leads because nothing is connected</div>
+        <div class="problem-icon">📞</div>
+        <div class="problem-text">Leads slipping through the cracks</div>
+        <div class="problem-sub">Calls, texts, and web forms with no real follow up system</div>
       </div>
       <div class="problem-item">
-        <div class="problem-icon">⏰</div>
-        <div class="problem-text">Wasting hours on content and follow-up</div>
-        <div class="problem-sub">That AI could handle in minutes</div>
+        <div class="problem-icon">🧾</div>
+        <div class="problem-text">Quotes and invoices done by hand</div>
+        <div class="problem-sub">Usually at night, after the actual work is done</div>
       </div>
       <div class="problem-item">
-        <div class="problem-icon">🌐</div>
-        <div class="problem-text">A website that doesn't represent you</div>
-        <div class="problem-sub">Or worse — no website at all</div>
+        <div class="problem-icon">📥</div>
+        <div class="problem-text">An inbox that runs your day</div>
+        <div class="problem-sub">The same questions, answered over and over</div>
       </div>
       <div class="problem-item">
         <div class="problem-icon">🤷</div>
-        <div class="problem-text">Heard about AI but don't know where to start</div>
-        <div class="problem-sub">And no one to explain it without the tech speak</div>
+        <div class="problem-text">Heard about AI, not sure where to start</div>
+        <div class="problem-sub">And nobody explains it without the tech speak</div>
       </div>
     </div>
   </div>
 </div>
 
-<!-- SERVICES -->
-<section id="services">
+<!-- THE AUDIT -->
+<section id="audit">
   <div class="section-inner">
-    <div class="section-label">What We Build</div>
-    <h2>Four ways we help your<br>business run <em>smarter.</em></h2>
-    <p class="section-sub">Each service is built from scratch, specific to your business — not templated, not generic, not outsourced.</p>
+    <div class="section-label">The $250 AI Workflow Audit</div>
+    <h2>What we cover in<br><em>your 60 minutes.</em></h2>
+    <p class="section-sub">We walk through your actual week, one piece at a time. For each part I want to know who does it, how often, and how long it takes. That's where the hours hide. No tech speak, no giant software overhaul.</p>
 
     <div class="services-grid">
       <div class="service-card">
         <div class="service-num">01</div>
-        <div class="service-icon">🤖</div>
-        <h3>AI Consulting</h3>
-        <p class="service-desc">We identify where AI can save you the most time, build the tools to do it, and show you how to use them without needing a tech background.</p>
+        <div class="service-icon">🔍</div>
+        <h3>We go through how you work</h3>
+        <p class="service-desc">A focused, one on one conversation about how your business runs today. In person, on Zoom, or by phone.</p>
         <ul class="service-list">
-          <li>Custom AI content systems — posts, emails, scripts in your voice</li>
-          <li>Automated follow-up sequences for leads and clients</li>
-          <li>AI-powered workflow setup and training</li>
-          <li>Done-with-you 90-minute sessions or full builds</li>
+          <li>How leads come in and who follows up</li>
+          <li>How you put together quotes and estimates</li>
+          <li>Invoicing and chasing payments</li>
+          <li>Your inbox and the admin you keep putting off</li>
+          <li>Scheduling jobs, visits, and appointments</li>
+          <li>Reviews, social posts, and marketing</li>
         </ul>
       </div>
 
       <div class="service-card">
         <div class="service-num">02</div>
-        <div class="service-icon">🌐</div>
-        <h3>Website Builds</h3>
-        <p class="service-desc">Clean, fast, professional websites built specifically for how you work — not a generic template you'll never update.</p>
+        <div class="service-icon">📝</div>
+        <h3>You get your AI Action Plan</h3>
+        <p class="service-desc">Within 24 hours of our call, a 1-page written plan lands in your inbox. Short, specific, and yours to keep.</p>
         <ul class="service-list">
-          <li>Full design and build — from concept to live</li>
-          <li>Deployed on your domain with your accounts</li>
-          <li>Lead forms, booking links, and contact flows</li>
-          <li>Ongoing updates and support available</li>
+          <li>Your 3 to 5 biggest time drains, and roughly what each one costs you a week</li>
+          <li>Quick wins you can do yourself this week, with the exact tools and steps</li>
+          <li>Bigger fixes worth building later, with a ballpark of the time they'd save</li>
+          <li>What to do first, second, and third</li>
         </ul>
       </div>
 
       <div class="service-card">
         <div class="service-num">03</div>
-        <div class="service-icon">🗂️</div>
-        <h3>Custom CRM Builds</h3>
-        <p class="service-desc">A CRM built for the way your business actually works — not a bloated platform you'll pay for and never fully use.</p>
+        <div class="service-icon">🛠️</div>
+        <h3>Who it's for</h3>
+        <p class="service-desc">Local small businesses that are busy, good at what they do, and buried in the office side of things.</p>
         <ul class="service-list">
-          <li>Client and lead tracking built for your workflow</li>
-          <li>Pipeline, service logs, route planning, and more</li>
-          <li>Multi-user with role-based access</li>
-          <li>AI tools built in — generate emails, summaries, outreach</li>
+          <li>Trades and contractors</li>
+          <li>Home services</li>
+          <li>Local shops and restaurants</li>
+          <li>Small agencies</li>
+          <li>Solo pros</li>
         </ul>
       </div>
 
       <div class="service-card">
         <div class="service-num">04</div>
-        <div class="service-icon">⚡</div>
-        <h3>AI Agency / Done-For-You</h3>
-        <p class="service-desc">You focus on your business. We handle the content, follow-up, and marketing — powered by AI, reviewed by a human, delivered on time.</p>
+        <div class="service-icon">⚙️</div>
+        <h3>If you want it built for you</h3>
+        <p class="service-desc">Plenty of fixes you'll be able to do yourself. For the bigger ones, I can set them up for you.</p>
         <ul class="service-list">
-          <li>Monthly content calendar — social, email, video scripts</li>
-          <li>Lead follow-up sequences built and managed</li>
-          <li>New AI tools deployed as technology evolves</li>
-          <li>Monthly strategy call and performance review</li>
+          <li>Automatic follow ups for new leads</li>
+          <li>Quote, invoice, and inbox helpers</li>
+          <li>A simple CRM or website, if you need one</li>
+          <li>Builds run $500 to $1,500, and your $250 audit fee comes off the price</li>
         </ul>
       </div>
     </div>
@@ -739,75 +747,75 @@ footer {
 <!-- HOW IT WORKS -->
 <section id="how" class="how-bg">
   <div class="section-inner">
-    <div class="section-label">The Process</div>
-    <h2>From idea to live in<br><em>days, not months.</em></h2>
-    <p class="section-sub">No endless back-and-forth. No vague timelines. You fill out the intake, we get to work, you get something real.</p>
+    <div class="section-label">How It Works</div>
+    <h2>Simple from<br><em>start to finish.</em></h2>
+    <p class="section-sub">No long sales process. Here's exactly what happens.</p>
 
     <div class="steps">
       <div class="step">
         <div class="step-num">1</div>
-        <div class="step-title">Fill Out the Intake</div>
-        <div class="step-desc">Answer a focused set of questions about your business, your goals, and what you need. Takes 10 minutes.</div>
+        <div class="step-title">Request your audit</div>
+        <div class="step-desc">Fill out the short form below. Tell me a little about your business and what's eating your time.</div>
       </div>
       <div class="step">
         <div class="step-num">2</div>
-        <div class="step-title">Discovery Call</div>
-        <div class="step-desc">We jump on a quick call to make sure we understand exactly what to build and confirm the right scope.</div>
+        <div class="step-title">We pick a time</div>
+        <div class="step-desc">I'll reach out within 24 hours to set up our 60 minutes. I'll send payment details before the session.</div>
       </div>
       <div class="step">
         <div class="step-num">3</div>
-        <div class="step-title">We Build It</div>
-        <div class="step-desc">Fast turnaround. You see progress early. We iterate until it's right — no disappearing for weeks.</div>
+        <div class="step-title">The deep dive</div>
+        <div class="step-desc">We go through your week together, and I'll show you a quick win or two live, using your own examples.</div>
       </div>
       <div class="step">
         <div class="step-num">4</div>
-        <div class="step-title">Handed Off & Running</div>
-        <div class="step-desc">You own everything. We walk you through it, and stay available for updates and future work.</div>
+        <div class="step-title">Your plan, next day</div>
+        <div class="step-desc">Your 1-page AI Action Plan arrives within 24 hours. Want me to build any of it? The $250 comes off the price.</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CREDIBILITY -->
+<!-- ABOUT -->
 <section id="about">
   <div class="section-inner">
     <div class="cred-grid">
       <div class="cred-text">
-        <div class="section-label">Why This Works</div>
-        <h2>Built by an agent.<br><em>Not a tech company.</em></h2>
-        <p>My name is George Chicolo. I'm an active real estate agent in Hillsdale, NJ — Bergen County, Pascack Valley, licensed in NY too. I started building AI tools for my own business because I was drowning in admin, missing follow-ups, and creating content nobody saw.</p>
-        <p>It worked. So I started building for others. <strong>The difference is I know what you actually deal with</strong> — because I deal with it too. Every tool I build gets tested in a real business first.</p>
+        <div class="section-label">Who You're Working With</div>
+        <h2>Hi, I'm George.<br><em>I keep it plain English.</em></h2>
+        <p>I'm George Chicolo III, based in Hillsdale, NJ. I started using AI in my own business because I was buried in admin, missing follow ups, and spending nights on stuff that should have taken minutes.</p>
+        <p>It worked, so now I help other local businesses do the same. <strong>You don't need to become a tech person.</strong> You just need to know the few changes that give you time back, and how to make them.</p>
         <div class="cred-points">
           <div class="cred-point">
-            <div class="cred-point-icon">🏡</div>
-            <div class="cred-point-text"><strong>Working agent, not just a consultant</strong>Active in Bergen County — I use everything I build in my own real estate business.</div>
+            <div class="cred-point-icon">🧰</div>
+            <div class="cred-point-text"><strong>I use this stuff every day</strong>What I recommend is what I've set up and used in a working business first.</div>
           </div>
           <div class="cred-point">
             <div class="cred-point-icon">🤝</div>
-            <div class="cred-point-text"><strong>Collaborative by design</strong>"CoLab" isn't just a name — every project is built with you, not handed off to a stranger.</div>
+            <div class="cred-point-text"><strong>Built with you</strong>You know your business, I know the tools. We figure it out together.</div>
           </div>
           <div class="cred-point">
-            <div class="cred-point-icon">⚡</div>
-            <div class="cred-point-text"><strong>Fast and practical</strong>No six-week discovery phases. You get something real, fast — and we iterate from there.</div>
+            <div class="cred-point-icon">✅</div>
+            <div class="cred-point-text"><strong>Practical over fancy</strong>If a simple fix does the job, that's what you get. No software you'll pay for and never use.</div>
           </div>
         </div>
       </div>
       <div class="stat-stack">
         <div class="stat-block">
-          <div class="stat-val">10+</div>
-          <div class="stat-label">Hours saved per week using our AI systems</div>
+          <div class="stat-val">60 min</div>
+          <div class="stat-label">One on one with George, walking through how your week really runs</div>
         </div>
         <div class="stat-block">
-          <div class="stat-val">Days</div>
-          <div class="stat-label">Average time from intake to live product — not weeks</div>
+          <div class="stat-val">24 hrs</div>
+          <div class="stat-label">Until your 1-page AI Action Plan is in your inbox</div>
         </div>
         <div class="stat-block">
-          <div class="stat-val">$0</div>
-          <div class="stat-label">Wasted on bloated software you barely use — we build to fit</div>
+          <div class="stat-val">3 to 5</div>
+          <div class="stat-label">Biggest time drains found, each with a practical fix</div>
         </div>
         <div class="stat-block">
-          <div class="stat-val">NJ +</div>
-          <div class="stat-label">Local roots, available nationwide via remote builds</div>
+          <div class="stat-val">$250</div>
+          <div class="stat-label">Credited toward any $500 to $1,500 build if you want it done for you</div>
         </div>
       </div>
     </div>
@@ -817,76 +825,52 @@ footer {
 <!-- PRICING -->
 <section id="pricing" style="background: var(--surface); border-top: 1px solid var(--border2);">
   <div class="section-inner">
-    <div class="section-label">Simple Pricing</div>
-    <h2>Flat fees. No surprises.<br><em>No monthly SaaS trap.</em></h2>
-    <p class="section-sub">You pay for what you need. If something changes after launch, updates are available at a clear hourly rate.</p>
+    <div class="section-label">Pricing</div>
+    <h2>Two ways to work together.<br><em>Plain and simple.</em></h2>
+    <p class="section-sub">Start with the audit. If you want help putting the plan in place, the $250 you paid comes off the build.</p>
 
     <div class="pricing-grid">
-      <div class="price-card">
-        <div class="price-tier">Tier 01</div>
-        <div class="price-name">The Spark</div>
-        <div class="price-amount">$597 <small>flat</small></div>
-        <p class="price-desc">Done-with-you. One 90-min session — we build your AI system together and you walk away using it immediately.</p>
-        <ul class="price-features">
-          <li>90-min live build session (Zoom)</li>
-          <li>AI content system built together</li>
-          <li>3 custom prompt templates</li>
-          <li>Follow-up message sequences</li>
-          <li>30-day check-in call</li>
-        </ul>
-        <div class="price-cta"><a href="#crm-intake" class="btn-ghost" style="display:block;text-align:center;text-decoration:none;">Get Started →</a></div>
-      </div>
-
       <div class="price-card featured">
-        <div class="featured-tag">⭐ Most Popular</div>
-        <div class="price-tier">Tier 02</div>
-        <div class="price-name">The System</div>
-        <div class="price-amount">$1,997 <small>flat</small></div>
-        <p class="price-desc">Done-for-you. Full build — custom CRM or website, AI tools, content system, and hands-on training.</p>
+        <div class="featured-tag">Start Here</div>
+        <div class="price-tier">Step 1</div>
+        <div class="price-name">AI Workflow Audit</div>
+        <div class="price-amount">$250 <small>flat</small></div>
+        <p class="price-desc">A 60-minute deep dive into how your business runs, plus a written plan you can act on right away.</p>
         <ul class="price-features">
-          <li>Everything in The Spark</li>
-          <li>Custom CRM or website build</li>
-          <li>Full content calendar (30 days)</li>
-          <li>7-touch follow-up sequences</li>
-          <li>AI assistant trained on your voice</li>
-          <li>2 weeks text support</li>
+          <li>60 minutes with George (in person, Zoom, or phone)</li>
+          <li>1-page AI Action Plan within 24 hours</li>
+          <li>Your 3 to 5 biggest time drains, each with a fix</li>
+          <li>Quick wins you can start this week</li>
+          <li>$250 credited toward any build</li>
         </ul>
-        <div class="price-cta"><a href="#crm-intake" class="btn-primary" style="display:block;text-align:center;text-decoration:none;">Start a Project →</a></div>
+        <div class="price-cta"><a href="#crm-intake" class="btn-primary" style="display:block;text-align:center;text-decoration:none;">Request Your $250 Audit →</a></div>
       </div>
 
       <div class="price-card">
-        <div class="price-tier">Tier 03</div>
-        <div class="price-name">The Edge</div>
-        <div class="price-amount">$497 <small>/mo</small></div>
-        <p class="price-desc">Ongoing retainer. We stay in your corner — updating tools, creating content, and keeping your systems running.</p>
+        <div class="price-tier">Step 2, if you want it</div>
+        <div class="price-name">Custom Build / Automation</div>
+        <div class="price-amount">$500 to $1,500</div>
+        <p class="price-desc">I build the fixes from your plan, set them up on your accounts, and show you how to use them. Price depends on scope, and your $250 audit fee comes off it.</p>
         <ul class="price-features">
-          <li>Monthly content creation session</li>
-          <li>New prompts and tools monthly</li>
-          <li>CRM updates and pipeline management</li>
-          <li>Monthly 1:1 strategy call</li>
-          <li>Priority access via text</li>
+          <li>Automatic lead follow ups</li>
+          <li>Quote, invoice, and inbox helpers</li>
+          <li>Simple CRM or website, if you need one</li>
+          <li>Walkthrough so you and your team can run it</li>
+          <li>Ongoing help available if you want it</li>
         </ul>
-        <div class="price-cta"><a href="#crm-intake" class="btn-ghost" style="display:block;text-align:center;text-decoration:none;">Get Started →</a></div>
+        <div class="price-cta"><a href="#crm-intake" class="btn-ghost" style="display:block;text-align:center;text-decoration:none;">Ask About a Build →</a></div>
       </div>
-    </div>
-
-    <div style="margin-top:20px;background:var(--card);border:1px solid var(--border2);border-radius:12px;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;">
-      <div>
-        <div style="font-family:'Syne',sans-serif;font-weight:700;color:#fff;margin-bottom:4px">Brokerage & Team Packages</div>
-        <div style="font-size:0.84rem;color:var(--muted)">Rolling out to your whole office? Custom pricing based on team size — typically $3,000–$8,000. One build, every agent wins.</div>
-      </div>
-      <a href="#crm-intake" class="btn-ghost">Let's Talk →</a>
     </div>
   </div>
 </section>
 
-<!-- CRM INTAKE QUESTIONNAIRE -->
+<!-- AUDIT / PROJECT REQUEST FORM -->
 <section id="crm-intake" class="form-bg">
   <div class="section-inner">
     <div class="form-header">
-      <div class="section-label" style="text-align:center">Start a Project</div>
-      <h2>Tell us about your business.<br><em>We'll build the right thing.</em></h2>
-      <p>Fill this out and George will reach out within 24 hours to set up a quick call. The more detail you give, the better the result.</p>
+      <div class="section-label" style="text-align:center">Request Your Audit</div>
+      <h2>Tell me about your business.<br><em>I'll take it from there.</em></h2>
+      <p>Fill this out and I'll reach out within 24 hours to set up your 60-minute audit. Already had your audit and want a build quote? Same form works.</p>
     </div>
 
     <div id="form-container">
@@ -895,7 +879,7 @@ footer {
         <!-- SECTION 1: YOU -->
         <div class="form-section-head">
           <span class="form-section-num">01</span>
-          <span class="form-section-title">About You & Your Business</span>
+          <span class="form-section-title">About You &amp; Your Business</span>
         </div>
         <div class="form-body">
           <div class="two-col">
@@ -920,17 +904,18 @@ footer {
           </div>
           <div class="field">
             <div class="field-label">What does your business do?</div>
-            <div class="field-hint">Explain it like you would to a friend. What do you sell or do, and who do you help?</div>
-            <textarea id="f-what" placeholder="e.g. I run a corporate coffee service — we place machines in offices and deliver beans on a subscription. Or: I'm a real estate agent in Bergen County focused on residential..."></textarea>
+            <div class="field-hint">Explain it like you would to a friend. What do you do, and who do you do it for?</div>
+            <textarea id="f-what" placeholder="e.g. I run a small HVAC company with three trucks, mostly residential service calls. Or: I own a cafe and do catering on the side..."></textarea>
           </div>
           <div class="field">
             <div class="field-label">Industry</div>
             <div class="opts row">
-              <label class="opt"><input type="radio" name="industry" value="Real Estate" /> Real Estate</label>
-              <label class="opt"><input type="radio" name="industry" value="Coffee / Food Service" /> Coffee / Food Service</label>
-              <label class="opt"><input type="radio" name="industry" value="Professional Services" /> Professional Services</label>
+              <label class="opt"><input type="radio" name="industry" value="Trades / Contractor" /> Trades / Contractor</label>
               <label class="opt"><input type="radio" name="industry" value="Home Services" /> Home Services</label>
-              <label class="opt"><input type="radio" name="industry" value="Retail / E-commerce" /> Retail / E-commerce</label>
+              <label class="opt"><input type="radio" name="industry" value="Restaurant / Food" /> Restaurant / Food</label>
+              <label class="opt"><input type="radio" name="industry" value="Local Shop / Retail" /> Local Shop / Retail</label>
+              <label class="opt"><input type="radio" name="industry" value="Small Agency" /> Small Agency</label>
+              <label class="opt"><input type="radio" name="industry" value="Solo Pro" /> Solo Pro</label>
               <label class="opt"><input type="radio" name="industry" value="Other" /> Other</label>
             </div>
           </div>
@@ -941,118 +926,120 @@ footer {
         <!-- SECTION 2: WHAT YOU NEED -->
         <div class="form-section-head">
           <span class="form-section-num">02</span>
-          <span class="form-section-title">What Do You Need Built?</span>
+          <span class="form-section-title">What Are You Looking For?</span>
         </div>
         <div class="form-body">
           <div class="field">
-            <div class="field-label">What are you looking to build? * (check all that apply)</div>
+            <div class="field-label">What can I help with? * (check all that apply)</div>
             <div class="opts">
-              <label class="opt"><input type="checkbox" value="Custom CRM" /> 🗂️ Custom CRM — track clients, leads, pipeline, follow-ups</label>
-              <label class="opt"><input type="checkbox" value="Website" /> 🌐 Website — clean, professional, built to convert</label>
-              <label class="opt"><input type="checkbox" value="AI Tools / Consulting" /> 🤖 AI Tools — content, follow-up, workflows built for my business</label>
-              <label class="opt"><input type="checkbox" value="AI Agency Retainer" /> ⚡ AI Agency — done-for-you monthly content and marketing</label>
-              <label class="opt"><input type="checkbox" value="Not sure — help me figure it out" /> 🤷 Not sure — I know I need something, help me figure out what</label>
+              <label class="opt"><input type="checkbox" value="$250 AI Workflow Audit" /> 🔍 $250 AI Workflow Audit: 60 minutes plus a 1-page AI Action Plan (start here)</label>
+              <label class="opt"><input type="checkbox" value="Custom Build / Automation" /> ⚙️ Custom build or automation: I already know what I want set up</label>
+              <label class="opt"><input type="checkbox" value="Custom CRM" /> 🗂️ Custom CRM: track customers, leads, and follow ups</label>
+              <label class="opt"><input type="checkbox" value="Website" /> 🌐 Website: clean, simple, and easy to contact you from</label>
+              <label class="opt"><input type="checkbox" value="AI Tools / Consulting" /> 🤖 AI tools for follow ups, content, or day to day workflows</label>
+              <label class="opt"><input type="checkbox" value="Not sure, help me figure it out" /> 🤷 Not sure yet, help me figure out what makes sense</label>
             </div>
           </div>
           <div class="field">
-            <div class="field-label">What's the #1 problem you're trying to solve?</div>
-            <div class="field-hint">Be specific — the more honest, the better we can help.</div>
-            <textarea id="f-problem" placeholder="e.g. I have 40 active accounts but track everything on a spreadsheet. Things fall through. I need a real system. Or: I'm not posting consistently and my leads go cold after day 2..."></textarea>
+            <div class="field-label">What's the #1 thing eating your time?</div>
+            <div class="field-hint">Be specific. The more honest, the more useful the audit.</div>
+            <textarea id="f-problem" placeholder="e.g. Quotes take me 45 minutes each and I do ten a week. Or: leads come in by text and I lose track of who I got back to..."></textarea>
           </div>
           <div class="field">
-            <div class="field-label">What are you currently using to manage your business?</div>
+            <div class="field-label">What are you using to run your business today?</div>
             <div class="opts">
               <label class="opt"><input type="radio" name="current" value="Spreadsheet" /> Spreadsheet (Google Sheets / Excel)</label>
-              <label class="opt"><input type="radio" name="current" value="Nothing formal" /> Nothing formal — notes, memory, texts</label>
-              <label class="opt"><input type="radio" name="current" value="Generic CRM" /> A generic CRM (HubSpot, Salesforce, etc.) that doesn't fit my workflow</label>
+              <label class="opt"><input type="radio" name="current" value="Nothing formal" /> Nothing formal: notes, memory, texts</label>
+              <label class="opt"><input type="radio" name="current" value="Generic CRM" /> A CRM or job software that doesn't really fit how I work</label>
               <label class="opt"><input type="radio" name="current" value="Paper / whiteboard" /> Paper or whiteboard</label>
-              <label class="opt"><input type="radio" name="current" value="Multiple disconnected tools" /> Multiple tools that don't talk to each other</label>
+              <label class="opt"><input type="radio" name="current" value="Multiple disconnected tools" /> A bunch of tools that don't talk to each other</label>
             </div>
           </div>
         </div>
 
         <div class="form-divider"></div>
 
-        <!-- SECTION 3: CRM DETAILS -->
+        <!-- SECTION 3: CRM DETAILS (OPTIONAL) -->
         <div class="form-section-head">
           <span class="form-section-num">03</span>
-          <span class="form-section-title">CRM — What Needs to Be Tracked</span>
+          <span class="form-section-title">Optional: If You're Thinking About a CRM</span>
         </div>
         <div class="form-body">
+          <div class="field-hint" style="margin-top:0">Just booking the audit? Feel free to skip this section. We'll cover it together.</div>
           <div class="field">
-            <div class="field-label">What do you need to track for existing clients / accounts?</div>
+            <div class="field-label">What do you need to track for existing customers?</div>
             <div class="field-hint">Check everything that matters to your business.</div>
             <div class="opts">
               <label class="opt"><input type="checkbox" value="Contact info" /> Contact info (name, phone, email, company)</label>
-              <label class="opt"><input type="checkbox" value="Location / address" /> Location / address (for routing or field visits)</label>
-              <label class="opt"><input type="checkbox" value="Service history" /> Service history — what was done, when, by whom</label>
+              <label class="opt"><input type="checkbox" value="Location / address" /> Location or address (for routing or site visits)</label>
+              <label class="opt"><input type="checkbox" value="Service history" /> Service history: what was done, when, and by whom</label>
               <label class="opt"><input type="checkbox" value="Inventory / equipment" /> Inventory or equipment at each location</label>
-              <label class="opt"><input type="checkbox" value="Usage / consumption metrics" /> Usage or consumption metrics (e.g. cups, bags, units)</label>
+              <label class="opt"><input type="checkbox" value="Usage / consumption metrics" /> Usage or consumption (units, supplies, materials)</label>
               <label class="opt"><input type="checkbox" value="Contract / renewal dates" /> Contract or renewal dates</label>
               <label class="opt"><input type="checkbox" value="Notes and history" /> Notes and interaction history</label>
               <label class="opt"><input type="checkbox" value="Payment / billing status" /> Payment or billing status</label>
-              <label class="opt"><input type="checkbox" value="Account health / status" /> Account health / status (active, at-risk, churned)</label>
+              <label class="opt"><input type="checkbox" value="Account health / status" /> Customer status (active, at risk, lost)</label>
             </div>
           </div>
           <div class="field">
-            <div class="field-label">What do you need to track for leads / prospects?</div>
+            <div class="field-label">What do you need to track for leads?</div>
             <div class="opts">
               <label class="opt"><input type="checkbox" value="Lead contact info" /> Contact info and company details</label>
-              <label class="opt"><input type="checkbox" value="Pipeline stage" /> Pipeline stage (prospect → contacted → meeting → trial → won)</label>
-              <label class="opt"><input type="checkbox" value="Touchpoints" /> Touchpoints — every call, email, visit logged</label>
-              <label class="opt"><input type="checkbox" value="Follow-up dates" /> Follow-up dates and reminders</label>
-              <label class="opt"><input type="checkbox" value="Source" /> Lead source (referral, LinkedIn, cold outreach, etc.)</label>
-              <label class="opt"><input type="checkbox" value="Notes" /> Notes and client-specific info</label>
+              <label class="opt"><input type="checkbox" value="Pipeline stage" /> Where each lead stands (new → contacted → quoted → won)</label>
+              <label class="opt"><input type="checkbox" value="Touchpoints" /> Every call, text, email, and visit logged</label>
+              <label class="opt"><input type="checkbox" value="Follow-up dates" /> Follow up dates and reminders</label>
+              <label class="opt"><input type="checkbox" value="Source" /> Lead source (referral, Google, social, etc.)</label>
+              <label class="opt"><input type="checkbox" value="Notes" /> Notes and customer details</label>
             </div>
           </div>
           <div class="two-col">
             <div class="field">
-              <div class="field-label">How many active clients / accounts do you have?</div>
+              <div class="field-label">How many active customers do you have?</div>
               <select id="f-clients">
                 <option value="">Select...</option>
-                <option>Just starting out (0–10)</option>
-                <option>Small (10–50)</option>
-                <option>Medium (50–150)</option>
-                <option>Large (150–500)</option>
-                <option>Enterprise (500+)</option>
+                <option>Just starting out (0 to 10)</option>
+                <option>Small (10 to 50)</option>
+                <option>Medium (50 to 150)</option>
+                <option>Large (150 to 500)</option>
+                <option>500 or more</option>
               </select>
             </div>
             <div class="field">
-              <div class="field-label">How many users will use the CRM?</div>
+              <div class="field-label">How many people would use it?</div>
               <select id="f-users">
                 <option value="">Select...</option>
                 <option>Just me (1)</option>
-                <option>Small team (2–5)</option>
-                <option>Medium team (6–15)</option>
+                <option>Small team (2 to 5)</option>
+                <option>Medium team (6 to 15)</option>
                 <option>Large team (15+)</option>
               </select>
             </div>
           </div>
           <div class="field">
-            <div class="field-label">Any special features you know you need?</div>
+            <div class="field-label">Any features you already know you want?</div>
             <div class="opts">
-              <label class="opt"><input type="checkbox" value="Route planning" /> Route planning / map view for field visits</label>
-              <label class="opt"><input type="checkbox" value="AI tools" /> AI tools built in (generate emails, summaries, outreach)</label>
-              <label class="opt"><input type="checkbox" value="Dashboard" /> Dashboard with key metrics at a glance</label>
-              <label class="opt"><input type="checkbox" value="Mobile friendly" /> Mobile-friendly — using it in the field</label>
+              <label class="opt"><input type="checkbox" value="Route planning" /> Route planning or a map view for site visits</label>
+              <label class="opt"><input type="checkbox" value="AI tools" /> AI built in (draft emails, summaries, follow ups)</label>
+              <label class="opt"><input type="checkbox" value="Dashboard" /> A dashboard with the key numbers at a glance</label>
+              <label class="opt"><input type="checkbox" value="Mobile friendly" /> Works well on my phone in the field</label>
               <label class="opt"><input type="checkbox" value="Email / calendar integration" /> Email or calendar integration</label>
               <label class="opt"><input type="checkbox" value="Reporting" /> Reporting and export (CSV, PDF)</label>
-              <label class="opt"><input type="checkbox" value="Client portal" /> Client-facing portal or view</label>
-              <label class="opt"><input type="checkbox" value="Notifications / alerts" /> Alerts and follow-up reminders</label>
+              <label class="opt"><input type="checkbox" value="Client portal" /> A page or portal customers can see</label>
+              <label class="opt"><input type="checkbox" value="Notifications / alerts" /> Alerts and follow up reminders</label>
             </div>
           </div>
         </div>
 
         <div class="form-divider"></div>
 
-        <!-- SECTION 4: TIMELINE & BUDGET -->
+        <!-- SECTION 4: TIMING & BUDGET -->
         <div class="form-section-head">
           <span class="form-section-num">04</span>
-          <span class="form-section-title">Timeline & Budget</span>
+          <span class="form-section-title">Timing &amp; Budget</span>
         </div>
         <div class="form-body">
           <div class="field">
-            <div class="field-label">When do you need this?</div>
+            <div class="field-label">When would you like to start?</div>
             <div class="opts row">
               <label class="opt"><input type="radio" name="timeline" value="ASAP" /> ASAP</label>
               <label class="opt"><input type="radio" name="timeline" value="2 weeks" /> Within 2 weeks</label>
@@ -1061,33 +1048,32 @@ footer {
             </div>
           </div>
           <div class="field">
-            <div class="field-label">What's your budget range?</div>
+            <div class="field-label">What are you thinking for budget?</div>
             <div class="opts row">
-              <label class="opt"><input type="radio" name="budget" value="Under $500" /> Under $500</label>
-              <label class="opt"><input type="radio" name="budget" value="$500-$1,500" /> $500 – $1,500</label>
-              <label class="opt"><input type="radio" name="budget" value="$1,500-$3,000" /> $1,500 – $3,000</label>
-              <label class="opt"><input type="radio" name="budget" value="$3,000+" /> $3,000+</label>
-              <label class="opt"><input type="radio" name="budget" value="Not sure" /> Not sure — help me figure it out</label>
+              <label class="opt"><input type="radio" name="budget" value="$250 audit only" /> Just the $250 audit for now</label>
+              <label class="opt"><input type="radio" name="budget" value="$500-$1,500" /> $500 to $1,500 build</label>
+              <label class="opt"><input type="radio" name="budget" value="$1,500+" /> More than $1,500</label>
+              <label class="opt"><input type="radio" name="budget" value="Not sure" /> Not sure yet</label>
             </div>
           </div>
           <div class="field">
-            <div class="field-label">Anything else we should know?</div>
-            <div class="field-hint">Open field. Tell us anything — a specific feature, a deadline, a concern, something you've seen somewhere that you want.</div>
-            <textarea id="f-extra" placeholder="e.g. I saw a CRM someone built that showed a map of all my stops — I want something like that. Or: I need this to work on mobile since I'm always in the field..."></textarea>
+            <div class="field-label">Anything else I should know?</div>
+            <div class="field-hint">Good days and times for the audit, in person or Zoom, or anything else on your mind.</div>
+            <textarea id="f-extra" placeholder="e.g. Tuesday or Thursday mornings work best, and Zoom is easiest. Or: I'd rather meet at the shop..."></textarea>
           </div>
         </div>
 
         <div class="submit-area">
-          <div class="submit-note">📩 George will follow up within 24 hours to schedule a quick call.</div>
-          <button class="submit-btn" id="submit-btn" onclick="submitForm()">Submit Project Request →</button>
+          <div class="submit-note">📩 George will reach out within 24 hours to set up your 60-minute audit.</div>
+          <button class="submit-btn" id="submit-btn" onclick="submitForm()">Send My Request →</button>
         </div>
       </div>
 
       <!-- SUCCESS -->
       <div id="success-screen" class="success-screen">
         <div class="success-ring">✓</div>
-        <h2>Got it — we'll be in touch.</h2>
-        <p>Your project request came through. George will review everything and reach out within 24 hours to set up a quick call. Looking forward to building something great together.</p>
+        <h2>Got it. Talk soon.</h2>
+        <p>Your request came through. George will reach out within 24 hours to set up your 60-minute audit and answer any questions.</p>
       </div>
     </div>
   </div>
@@ -1096,23 +1082,24 @@ footer {
 <!-- CTA -->
 <section class="cta-section">
   <div class="cta-inner">
-    <div class="section-label" style="text-align:center">The Bottom Line</div>
-    <h2>The agents who figure this<br>out now <em>own their markets.</em></h2>
-    <p>The ones who wait will be chasing them. You don't need to overhaul everything — just one build to get the right foundation in place. Let's figure out what that looks like for you.</p>
+    <div class="section-label" style="text-align:center">Where To Start</div>
+    <h2>Not sure where AI fits<br>in your business? <em>Start with one hour.</em></h2>
+    <p>You don't need to overhaul anything. One conversation, one clear plan, and a few fixes you can use right away.</p>
     <div class="cta-actions">
-      <a href="#crm-intake" class="btn-primary">Start a Project →</a>
-      <a href="https://calendly.com/gchicolo3/30min" target="_blank" class="btn-ghost">Book a Free 30-Min Call →</a>
+      <a href="#crm-intake" class="btn-primary">Request Your $250 Audit →</a>
+      <a href="#book" class="btn-ghost">Questions First? Free Intro Call</a>
     </div>
   </div>
 </section>
 
-<!-- CALENDLY EMBED -->
+<!-- FREE INTRO CALL (CALENDLY, 30 MIN, NOT THE AUDIT) -->
 <section id="book" style="background:var(--bg);border-top:1px solid var(--border2);padding:80px 48px;">
   <div class="section-inner">
     <div style="text-align:center;margin-bottom:40px;">
-      <div class="section-label" style="text-align:center">Book a Call</div>
-      <h2 style="margin-bottom:10px;">Let's talk about<br><em>what to build.</em></h2>
-      <p style="color:var(--muted);font-size:0.94rem;max-width:480px;margin:0 auto;">No pitch. No pressure. Just a 30-minute conversation about your business and whether we're a fit.</p>
+      <div class="section-label" style="text-align:center">Free 30-Minute Intro Call</div>
+      <h2 style="margin-bottom:10px;">Have questions first?<br><em>Let's talk.</em></h2>
+      <p style="color:var(--muted);font-size:0.94rem;max-width:520px;margin:0 auto;">Grab a free 30-minute intro call to ask questions and see if the audit makes sense for you. This is a quick chat, not the audit itself. The 60-minute audit gets scheduled separately once you <a href="#crm-intake" style="color:var(--gold2);">request it above</a>.</p>
+      <p style="margin-top:16px;"><a href="https://calendly.com/gchicolo3/30min" target="_blank" rel="noopener" style="color:var(--muted);font-size:0.84rem;">Calendar not loading? Open the free intro call booking page →</a></p>
     </div>
     <div class="calendly-inline-widget"
       data-url="https://calendly.com/gchicolo3/30min?hide_gdpr_banner=1&background_color=0d1018&text_color=d8e2f5&primary_color=c8a84b"
@@ -1123,25 +1110,26 @@ footer {
 
 <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
 
-
 <footer>
   <div>
-    <div class="footer-logo">Chicolo Consultative <span>CoLab</span></div>
-    <div class="footer-note">Hillsdale, NJ · Serving agents and businesses nationwide</div>
+    <div class="footer-logo">Chicolo<span>colab</span></div>
+    <div class="footer-note">Hillsdale, NJ · Practical AI help for local small businesses</div>
   </div>
   <div class="footer-links">
-    <a href="#services">Services</a>
+    <a href="#audit">The Audit</a>
     <a href="#pricing">Pricing</a>
-    <a href="#crm-intake">Start a Project</a>
+    <a href="#crm-intake">Request Your Audit</a>
+    <a href="#book">Free Intro Call</a>
   </div>
-  <div class="footer-note">
-    Separate from The Chicolo Group · Real estate services in Bergen County, NJ
+  <div class="footer-copy">
+    © 2026 Chicolocolab · George Chicolo III<br>
+    Chicolocolab is separate from The Chicolo Group.
   </div>
 </footer>
 
 <script>
 // ── GOOGLE APPS SCRIPT URL ──
-// Replace with your new Apps Script URL for this form
+// Form submissions post to this Apps Script endpoint.
 const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzcbnuJaqFfpC834iaAGzqVQAsVDYaH02regj670Qsj5Ed7f5MgINdSHi-MXqDY_pNECQ/exec';
 
 // ── OPTION INTERACTIVITY ──
@@ -1190,7 +1178,7 @@ async function submitForm() {
     'Email': gv('f-email'),
     'What They Do': gv('f-what'),
     'Industry': gr('industry'),
-    'What to Build': [...document.querySelectorAll('input[type="checkbox"]:checked')].map(c=>c.value).filter(v=>['Custom CRM','Website','AI Tools / Consulting','AI Agency Retainer','Not sure — help me figure it out'].includes(v)).join(', '),
+    'What to Build': [...document.querySelectorAll('input[type="checkbox"]:checked')].map(c=>c.value).filter(v=>['$250 AI Workflow Audit','Custom Build / Automation','Custom CRM','Website','AI Tools / Consulting','Not sure, help me figure it out'].includes(v)).join(', '),
     '#1 Problem': gv('f-problem'),
     'Current System': gr('current'),
     'Client Tracking Needs': [...document.querySelectorAll('input[type="checkbox"]:checked')].map(c=>c.value).filter(v=>['Contact info','Location / address','Service history','Inventory / equipment','Usage / consumption metrics','Contract / renewal dates','Notes and history','Payment / billing status','Account health / status'].includes(v)).join(', '),
